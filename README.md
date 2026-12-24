@@ -106,5 +106,6 @@ After changing the frontend environment variable, redeploy the frontend.
 Name: Divyansh Kumar 
 Roll Number: 2500320100476
 =======
-# fsd3-mt2
->>>>>>> 302c89f2b9fcf2cb8ff7540832a0b27a4037fe23
+##DEPLOYED LINK
+- BACKEND: `https://fsd3-mt2-backend-7fv6.onrender.com/`
+- FRONTEND: `https://fsd3-mt2-ur5a.onrender.com/`
